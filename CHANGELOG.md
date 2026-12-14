@@ -1,5 +1,8 @@
 ## [Unreleased]
 
+### Changed
+- vSphere: `--insecure` now defaults to `false`, so the vCenter/ESXi TLS certificate is verified unless `--insecure` (or `INSECURE=true`) is set explicitly
+
 ## Added
 - Azurerm added new resource: `azurerm_network_interface_security_group_association`
   ([Issue #389](https://github.com/cycloidio/terracognita/issues/389))
