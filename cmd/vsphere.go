@@ -70,5 +70,5 @@ func init() {
 	vsphereCmd.Flags().String("username", "", "Username (required)")
 	vsphereCmd.Flags().String("password", "", "Password (required)")
 	vsphereCmd.Flags().String("vsphereserver", "", "This is the vCenter Server FQDN or IP Address for vSphere API operations (required)")
-	vsphereCmd.Flags().Bool("insecure", true, "Insecure")
+	vsphereCmd.Flags().Bool("insecure", false, "Disable TLS certificate and host name verification for the vCenter/ESXi connection (credentials and responses become exposed to interception; use only for testing)")
 }
